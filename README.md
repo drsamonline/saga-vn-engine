@@ -37,7 +37,6 @@
   <a href="https://drsamonline.github.io/aethelgard-games/play/books/"><img src="https://img.shields.io/badge/▶_play_the_game_it_powers-2dd4bf?style=for-the-badge" alt="Play Aethelgard — The Books"></a>
 </p>
 
-
 <p align="center">
   <strong>A small, dependency-free visual-novel engine for the browser.</strong><br>
   Plain JavaScript · one stylesheet · no build step · works offline
@@ -99,6 +98,12 @@ browsers):
 ```bash
 python3 -m http.server 8000
 # open http://localhost:8000
+
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="saga-vn-engine — Saga — a small, dependency-free visual-novel engine for the browser. Plain JavaScript, one stylesheet, no build step." width="100%">
+</p>
+<!-- visual:end -->
 
 ![Screenshot](docs/shot.png)
 ```
